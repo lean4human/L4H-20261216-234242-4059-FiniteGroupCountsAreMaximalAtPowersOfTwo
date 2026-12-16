@@ -1,3 +1,21 @@
+# Maximum finite group counts at powers of two (Erdős Problem 1160)
+
+## Original statement
+
+For every nonnegative integer $m$ and every positive integer $n$ with $n\leq 2^m$, the conjecture asserts
+$$g(n)\leq g(2^m).$$
+The comparison includes the order $2^m$ itself and allows ties.
+
+## Source or original work
+
+Some of Paul’s favorite problems, item 5.71 (1999). Blackburn, Neumann and Venkataraman, Enumeration of Finite Groups, Question 22.16 (2007).
+
+## Definitions and assumptions
+
+For each positive integer $n$, let $g(n)$ be the number of isomorphism classes of finite groups of order $n$. Count each class once.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
