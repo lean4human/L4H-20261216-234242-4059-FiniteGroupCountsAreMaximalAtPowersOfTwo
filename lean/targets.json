@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234242-4059-FiniteGroupCountsAreMaximalAtPowersOfTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "08d362a99f5479b3cc6fbfc00c6609f5752de61b1255b0587cc0dd658df6dd50",
+      "source": {
+        "revision": "62a077e8be97b1309558142c3bf77686680373d5",
+        "path": "README.md",
+        "sha256": "da30b3da045339de8612e9c748fb11c08aceacd538921ab13332ff6a4c755e25",
+        "authors": [
+          "Various (1999 conference booklet contributors)"
+        ],
+        "locator": "Item 5.71, the conjecture that the group count at a power of two is maximal among orders up to that power. Chapter 22, Question 22.16, the pointwise maximum at powers of two and the account of its uncertain attribution.",
+        "prior_credit": "The 1999 booklet records the conjecture under collective bibliographic credit. Blackburn, Neumann and Venkataraman report attributions to Paul Erdős, Graham Higman and others. The original proposer and proposal year remain untraced. The Erdős Problems transcription reports Pantelidakis’s partial result for odd orders at exponents of at least 3619."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every nonnegative integer $m$ and every positive integer $n$ with $n\\leq 2^m$, the conjecture asserts\n$$g(n)\\leq g(2^m).$$\nThe comparison includes the order $2^m$ itself and allows ties.",
+          "title": "Maximum finite group counts at powers of two (Erdős Problem 1160)",
+          "value": "This states exactly when the count at a power of two attains a record among finite group counts. A single smaller order with a larger count would refute it."
+        },
+        "zh": {
+          "statement": "对每个非负整数 $m$ 和每个满足 $n\\leq 2^m$ 的正整数 $n$，猜想断言\n$$g(n)\\leq g(2^m).$$\n比较范围包含 $2^m$ 阶本身，允许计数相同。",
+          "title": "二幂阶的有限群同构类数达到最大值（Erdős 第 1160 题）",
+          "value": "这一精确表述检验每个二幂阶是否都在有限群同构类数上达到当时的最大值。只需找到一个同构类数更多的较小阶，即可否定猜想。"
+        }
+      }
+    }
+  }
 }
